@@ -1,5 +1,7 @@
 # ⚡ Minimalist Joke Generator `v3.0`
 
+![Views](https://visitor-badge.laobi.icu/badge?page_id=PIUSHSHAJI.sample-joke-app&left_color=%230f172a&right_color=%230284c7&left_text=Views)
+
 A sleek, futuristic, and fluid front-end web application that fetches random dad jokes in real time using a public REST API—wrapped in a dark-blue glassmorphism UI with smooth animations, auto-play, and local favorites.
 
 ## 🚀 Live Demo
@@ -39,4 +41,3 @@ sample-joke-app/
 ├── style.css    # Futuristic glass UI and fluid animations
 ├── script.js    # API fetching, auto-play, shortcuts, and favorites
 └── README.md    # Project documentation
-s
