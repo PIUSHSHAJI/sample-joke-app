@@ -4,14 +4,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Minimalist Joke Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="card">
-        <h1>😂 Quick Joke</h1>
-        <p id="joke-text">Click the button below to fetch a fresh joke!</p>
-        <button id="joke-btn">Get a Joke</button>
-    </div>
+    <!-- Ambient fluid background orbs -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <main class="card">
+        <header class="header">
+            <div class="brand">
+                <div class="logo-dot"></div>
+                <h1>Quick Joke</h1>
+                <span class="badge">v3.0</span>
+            </div>
+            <div class="stats">
+                <span title="Jokes read this session">⚡ <strong id="joke-count">0</strong></span>
+            </div>
+        </header>
+
+        <section class="joke-stage">
+            <p id="joke-text" class="joke-text">Tap below or press Space for a fresh joke.</p>
+            <div class="progress-track" id="progress-track" hidden>
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+        </section>
+
+        <div class="actions">
+            <button id="joke-btn" class="btn-primary">
+                <span>Get a Joke</span>
+            </button>
+            <button id="copy-btn" class="btn-icon" title="Copy (C)" disabled>Copy</button>
+            <button id="fav-btn" class="btn-icon" title="Save Favorite (S)" disabled>★</button>
+            <button id="auto-btn" class="btn-icon" title="Auto-play every 10s">Auto</button>
+        </div>
+
+        <p id="toast" class="toast" aria-live="polite"></p>
+
+        <div class="drawer-toggle">
+            <button id="toggle-favs" class="link-btn">
+                Favorites (<span id="fav-count">0</span>) <span id="drawer-arrow">▾</span>
+            </button>
+            <button id="clear-favs" class="link-btn danger" hidden>Clear All</button>
+        </div>
+
+        <section class="favorites" id="fav-drawer" hidden>
+            <ul id="fav-list"></ul>
+            <p id="empty-favs" class="empty-msg">No saved jokes yet. Hit ★ to keep your best ones.</p>
+        </section>
+
+        <footer class="hint">
+            <span><kbd>Space</kbd> Next</span>
+            <span><kbd>C</kbd> Copy</span>
+            <span><kbd>S</kbd> Save</span>
+        </footer>
+    </main>
+
     <script src="script.js"></script>
 </body>
 </html>
