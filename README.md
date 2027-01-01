@@ -41,3 +41,18 @@ sample-joke-app/
 ├── style.css    # Futuristic glass UI and fluid animations
 ├── script.js    # API fetching, auto-play, shortcuts, and favorites
 └── README.md    # Project documentation
+```
+
+## 🔧 Running Locally
+
+No build tools or dependencies required:
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/PIUSHSHAJI/sample-joke-app.git](https://github.com/PIUSHSHAJI/sample-joke-app.git)
+   ```
+2. Open `index.html` directly in your browser (or use the Live Server extension in VS Code).
+
+---
+
+*Built by [PIUSHSHAJI](https://github.com/PIUSHSHAJI) • Latest release: `v3.0.0`*
